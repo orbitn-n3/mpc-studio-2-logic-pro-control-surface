@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<installer-gui-script minSpecVersion="2">
+    <title>MPC Studio 2 for Logic Pro</title>
+    <!-- Installs into the home folder, so no administrator password is needed -->
+    <domains enable_anywhere="false" enable_currentUserHome="true" enable_localSystem="false"/>
+    <options customize="never" require-scripts="false" hostArchitectures="arm64,x86_64" rootVolumeOnly="true"/>
+    <volume-check><allowed-os-versions><os-version min="11.0"/></allowed-os-versions></volume-check>
+    <welcome file="welcome.html" mime-type="text/html"/>
+    <conclusion file="conclusion.html" mime-type="text/html"/>
+    <choices-outline><line choice="main"/></choices-outline>
+    <choice id="main" title="MPC Studio 2 for Logic Pro"><pkg-ref id="com.orbitn-n3.mpc-studio-2-logic"/></choice>
+    <pkg-ref id="com.orbitn-n3.mpc-studio-2-logic" version="@VERSION@">main.pkg</pkg-ref>
+</installer-gui-script>

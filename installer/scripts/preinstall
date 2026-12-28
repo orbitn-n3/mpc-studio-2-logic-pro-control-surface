@@ -1,0 +1,5 @@
+#!/bin/bash
+# Keep a copy of the script that is about to be replaced, in case its button table was edited.
+F="$2/MPC Studio.device/config.lua"
+[ -f "$F" ] && cp -p "$F" "$F.previous"
+exit 0

@@ -1,0 +1,5 @@
+#!/bin/bash
+# Korean text on the display for a Mac that runs in Korean, English otherwise
+F="$2/MPC Studio.device/config.lua"
+defaults read -g AppleLanguages 2>/dev/null | sed -n 2p | grep -q '"\{0,1\}ko' && sed -i '' "s/^local MAC_LANGUAGE = 'en'/local MAC_LANGUAGE = 'ko'/" "$F"
+exit 0
