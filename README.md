@@ -1,14 +1,14 @@
-# MPC Studio 2 for Logic Pro
+# MPC Studio 2 Control Surface for Logic Pro
 
 **English** · [한국어](README.ko.md)
 
 [![Buy me a coffee](https://img.shields.io/badge/%E2%98%95_Buy_me_a_coffee-orbitn.n3-FFDD00?labelColor=333)](https://buymeacoffee.com/orbitn.n3)
 
-Use the **Akai MPC Studio 2 (mk2)** as a control surface in Logic Pro: transport, tracks, volume and pan, zoom, pads with velocity, lights and the display. Logic reads the script directly; no extra app has to run.
+Connects the **Akai MPC Studio 2 (mk2)** to Logic Pro as a MIDI control surface: transport, tracks, volume and pan, zoom, pads with velocity, lights and the display. Logic reads the script directly; no extra app has to run.
 
-![The MPC's display](tools/lcd_preview.png)
+![The MPC's display](tools/lcd_en.png)
 
-> **This is a beta.** It has been used on one setup only: an MPC Studio 2 with Logic Pro 13.0 on macOS 26. If something is wrong on yours, please [open an issue](https://github.com/orbitn-n3/mpc-studio-2-logic/issues).
+> **This is a beta.** It has been used on one setup only: an MPC Studio 2 with Logic Pro 13.0 on macOS 26. If something is wrong on yours, please [open an issue](https://github.com/orbitn-n3/mpc-studio-2-logic-pro-control-surface/issues).
 
 ## Chop samples with the pads: OrbitChop
 
@@ -18,7 +18,7 @@ You do not need it for anything else here. Without it, only the functions marked
 
 ## Install
 
-1. Download `MPC-Studio-2-for-Logic-0.9.2.pkg` from [Releases](https://github.com/orbitn-n3/mpc-studio-2-logic/releases).
+1. Download `MPC-Studio-2-Control-Surface-0.9.3.pkg` from [Releases](https://github.com/orbitn-n3/mpc-studio-2-logic-pro-control-surface/releases).
 2. Save your project and quit Logic Pro.
 3. Open the installer. It is not notarized by Apple yet, so macOS stops it: go to **System Settings > Privacy & Security**, scroll down and click **Open Anyway**.
 4. Connect the MPC and open Logic Pro. **MPC Studio** appears by itself under Logic Pro > Control Surfaces > Setup.

@@ -2,7 +2,7 @@
 # Packs the script into an installer in dist/.
 # Optional: SIGN_PKG="Developer ID Installer: ..." NOTARY_PROFILE=<notarytool profile>
 set -euo pipefail
-cd "$(dirname "$0")/.."; NAME=MPC-Studio-2-for-Logic
+cd "$(dirname "$0")/.."; NAME=MPC-Studio-2-Control-Surface
 V=$(sed -nE 's/^-- Version ([0-9.]+)$/\1/p' "MIDI Device Scripts/Akai Professional/MPC Studio.device/config.lua")
 W=$(mktemp -d "${TMPDIR:-/tmp}/mpc-pkg.XXXXXX"); trap 'rm -rf "$W"' EXIT
 mkdir -p dist "$W/root" "$W/pkgs"

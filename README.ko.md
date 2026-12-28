@@ -1,14 +1,14 @@
-# Logic Pro용 MPC Studio 2
+# Logic Pro용 MPC Studio 2 컨트롤 서피스
 
 [English](README.md) · **한국어**
 
 [![커피 한 잔 사주기](https://img.shields.io/badge/%E2%98%95_%EC%BB%A4%ED%94%BC_%ED%95%9C_%EC%9E%94_%EC%82%AC%EC%A3%BC%EA%B8%B0-orbitn.n3-FFDD00?labelColor=333)](https://buymeacoffee.com/orbitn.n3)
 
-**Akai MPC Studio 2 (mk2)** 를 Logic Pro 컨트롤 서피스로 쓰게 해 주는 스크립트입니다. 재생과 녹음, 트랙, 볼륨과 팬, 확대/축소, 벨로시티 패드, 버튼 불빛과 화면까지 연결합니다. 따로 켜 둘 앱 없이 Logic이 직접 읽습니다.
+**Akai MPC Studio 2 (mk2)** 를 Logic Pro의 MIDI 컨트롤 서피스로 쓰게 해 주는 스크립트입니다. 재생과 녹음, 트랙, 볼륨과 팬, 확대/축소, 벨로시티 패드, 버튼 불빛과 화면까지 연결합니다. 따로 켜 둘 앱 없이 Logic이 직접 읽습니다.
 
-![MPC 화면](tools/lcd_preview.png)
+![MPC 화면](tools/lcd_ko.png)
 
-> **베타입니다.** MPC Studio 2 한 대와 Logic Pro 13.0, macOS 26에서만 직접 써 봤습니다. 문제가 있으면 [Issues](https://github.com/orbitn-n3/mpc-studio-2-logic/issues)에 알려 주세요.
+> **베타입니다.** MPC Studio 2 한 대와 Logic Pro 13.0, macOS 26에서만 직접 써 봤습니다. 문제가 있으면 [Issues](https://github.com/orbitn-n3/mpc-studio-2-logic-pro-control-surface/issues)에 알려 주세요.
 
 ## 패드로 샘플까지 자르고 싶다면: OrbitChop
 
@@ -18,7 +18,7 @@
 
 ## 설치
 
-1. [Releases](https://github.com/orbitn-n3/mpc-studio-2-logic/releases)에서 `MPC-Studio-2-for-Logic-0.9.2.pkg`를 내려받습니다.
+1. [Releases](https://github.com/orbitn-n3/mpc-studio-2-logic-pro-control-surface/releases)에서 `MPC-Studio-2-Control-Surface-0.9.3.pkg`를 내려받습니다.
 2. 프로젝트를 저장하고 Logic Pro를 종료합니다.
 3. 설치 파일을 엽니다. 아직 Apple 공증을 받지 않아 macOS가 막습니다. **시스템 설정 > 개인정보 보호 및 보안** 맨 아래에서 **그래도 열기**를 누르세요.
 4. MPC를 연결하고 Logic Pro를 엽니다. Logic Pro > 컨트롤 서피스 > 설정에 **MPC Studio**가 자동으로 나타납니다.

@@ -1,6 +1,6 @@
--- MPC Studio 2 for Logic Pro: MIDI Device Script for the Akai MPC Studio mk2
--- Version 0.9.2
--- github.com/orbitn-n3/mpc-studio-2-logic
+-- MPC Studio 2 Control Surface for Logic Pro: MIDI Device Script for the Akai MPC Studio mk2
+-- Version 0.9.3
+-- github.com/orbitn-n3/mpc-studio-2-logic-pro-control-surface
 --
 -- The MPC is a "dumb" device: every button only sends a note and every LED has to be
 -- lit by the host. This script therefore
